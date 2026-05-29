@@ -100,7 +100,7 @@ export function Services() {
   }, []);
 
   return (
-    <section ref={sectionRef} id="services" className="py-32 bg-white relative overflow-hidden">
+    <section ref={sectionRef} id="services" className="py-32 pb-0 bg-white relative overflow-hidden">
       {/* Ghost text */}
       <div
         ref={ghostTextRef}

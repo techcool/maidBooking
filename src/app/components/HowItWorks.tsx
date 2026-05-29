@@ -132,7 +132,7 @@ export function HowItWorks() {
   };
 
   return (
-    <section ref={sectionRef} className="py-32 relative overflow-hidden bg-gray-100">
+    <section ref={sectionRef} className="py-32 relative overflow-hidden bg-black">
       {/* Ghost text parallaxing right */}
       <div
         ref={ghostRef}
@@ -141,7 +141,7 @@ export function HowItWorks() {
       >
         <span
           className="font-black uppercase"
-          style={{ fontSize: 'clamp(6rem, 15vw, 18rem)', opacity: 0.06, color: '#000', letterSpacing: '-0.02em' }}
+          style={{ fontSize: 'clamp(6rem, 15vw, 18rem)', opacity: 0.08, color: '#fff', letterSpacing: '-0.02em' }}
         >
           HOW IT WORKS &nbsp; HOW IT WORKS
         </span>
@@ -155,11 +155,10 @@ export function HowItWorks() {
             {/* Left aligned, smaller title */}
             <div ref={titleRef} className="mb-16">
               <p className="uppercase tracking-[0.3em] text-[#F78303] text-sm mb-3">Simple process</p>
-              <h2 className="font-large text-black mb-2 font-bold" style={{ fontSize: 'clamp(1.2rem, 3vw, 2.5rem)', lineHeight: 1.1 }}>
+              <h2 className="font-large text-white mb-2 font-bold" style={{ fontSize: 'clamp(1.2rem, 3vw, 2.5rem)', lineHeight: 1.1 }}>
                 How It Works
               </h2>
-             
-              <p className="text-gray-600 text-sm max-w-sm mt-4 leading-relaxed">
+              <p className="text-gray-400 text-sm max-w-sm mt-4 leading-relaxed">
                 Simple, fast, and hassle-free booking process
               </p>
             </div>
@@ -167,7 +166,7 @@ export function HowItWorks() {
             {/* Timeline */}
             <div className="timeline-container relative">
               {/* Vertical timeline line */}
-              <div className="absolute left-[18px] top-0 bottom-0 w-0.5 bg-gradient-to-b from-[#F78303] to-gray-400 origin-top" ref={timelineRef} style={{ scaleY: 0 }} />
+              <div className="absolute left-[18px] top-0 bottom-0 w-0.5 bg-gradient-to-b from-[#F78303] to-gray-600 origin-top" ref={timelineRef} style={{ scaleY: 0 }} />
 
               <div className="space-y-8">
                 {steps.map((step, index) => (
@@ -186,10 +185,10 @@ export function HowItWorks() {
 
                     {/* Step content */}
                     <div className="flex-1 pl-20 pt-1">
-                      <h3 className="text-xl font-bold text-black mb-2 group-hover:text-[#F78303] transition-colors">
+                      <h3 className="text-xl font-bold text-white mb-2 group-hover:text-[#F78303] transition-colors">
                         {step.title}
                       </h3>
-                      <p className="text-gray-700 text-sm leading-relaxed">{step.description}</p>
+                      <p className="text-gray-400 text-sm leading-relaxed">{step.description}</p>
                     </div>
                   </motion.div>
                 ))}
@@ -209,33 +208,33 @@ export function HowItWorks() {
                 transition={{ duration: 0.4 }}
                 className="rounded-3xl p-10 shadow-lg border border-orange-100"
                 style={{
-                  background: 'linear-gradient(135deg, #FDE8D0 0%, #FFFFFF 100%)',
+                  background: 'linear-gradient(135deg, #1a1a1a 0%, #0a0a0a 100%)',
                 }}
               >
                 {/* Card Header */}
-                <div className="mb-6 border-b border-gray-200 pb-3">
-                  <h3 className="text-2xl font-black text-black mb-2">{steps[activeStep].cardTitle}</h3>
+                <div className="mb-6 border-b border-gray-700 pb-3">
+                  <h3 className="text-2xl font-black text-white mb-2">{steps[activeStep].cardTitle}</h3>
                   <p className="text-[#F78303] font-semibold">{steps[activeStep].cardSubtitle}</p>
                 </div>
 
                 {/* Card Body - Two columns */}
-                <div className="grid grid-cols-2 gap-6 mb-8 pb-8 border-b border-gray-200">
+                <div className="grid grid-cols-2 gap-6 mb-8 pb-8 border-b border-gray-700">
                   {/* Time Info */}
                   <div>
                     <div className="flex items-center gap-2 mb-2">
-                      <div className="w-5 h-5 flex items-center justify-center text-black">
+                      <div className="w-5 h-5 flex items-center justify-center text-white">
                         <svg className="w-4 h-4" fill="currentColor" viewBox="0 0 24 24">
                           <circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" strokeWidth="2" />
                           <path d="M12 6v6l4 2" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" />
                         </svg>
                       </div>
-                      <span className="text-blacktext-sm">{steps[activeStep].time}</span>
+                      <span className="text-white text-sm">{steps[activeStep].time}</span>
                     </div>
                   </div>
 
                   {/* Duration Info */}
                   <div>
-                    <span className="text-gray-700 font-semibold">{steps[activeStep].duration}</span>
+                    <span className="text-gray-300 font-semibold">{steps[activeStep].duration}</span>
                   </div>
 
                   {/* Type Info */}
@@ -245,12 +244,12 @@ export function HowItWorks() {
 
                   {/* Professional Info */}
                   <div>
-                    <span className="text-gray-900 font-semibold">{steps[activeStep].name}</span>
+                    <span className="text-gray-200 font-semibold">{steps[activeStep].name}</span>
                   </div>
                 </div>
 
                 {/* Button */}
-                <button className="w-full py-3 rounded-xl font-semibold text-[#F78303] border-2 border-[#F78303] hover:bg-[#F78303] hover:text-white transition-all duration-300">
+                <button className="w-full cursor-pointer py-3 rounded-xl font-semibold text-[#F78303] border-2 border-[#F78303] hover:bg-[#F78303] hover:text-white transition-all duration-300">
                   Manage Booking
                 </button>
               </motion.div>

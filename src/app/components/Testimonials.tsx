@@ -94,7 +94,7 @@ export function Testimonials() {
   };
 
   return (
-    <section ref={sectionRef} className="py-32 bg-white overflow-hidden relative">
+    <section ref={sectionRef} className="py-32 pb-0 bg-white overflow-hidden relative">
       <div className="max-w-[1680px] mx-auto px-6 lg:px-12">
         {/* Title */}
         <div ref={titleRef} className="text-center mb-20">
@@ -204,7 +204,7 @@ export function Testimonials() {
           <div className="flex items-center justify-center gap-6 mt-12">
             <button
               onClick={prev}
-              className="w-12 h-12 rounded-full border-2 border-gray-200 flex items-center justify-center text-gray-400 hover:border-[#F78303] hover:text-[#F78303] transition-all duration-300"
+              className="w-12 h-12 rounded-full border-2 border-gray-200 flex items-center justify-center text-gray-400 hover:border-[#F78303] hover:text-[#F78303] transition-all duration-300 cursor-pointer"
             >
               <ChevronLeft size={20} />
             </button>
@@ -213,7 +213,7 @@ export function Testimonials() {
               <button
                 key={index}
                 onClick={() => goTo(index)}
-                className={`transition-all duration-300 rounded-full ${
+                className={`transition-all duration-300 rounded-full cursor-pointer ${
                   index === activeIndex
                     ? 'w-8 h-3 bg-[#F78303]'
                     : 'w-3 h-3 bg-gray-200 hover:bg-gray-300'
@@ -223,7 +223,7 @@ export function Testimonials() {
 
             <button
               onClick={next}
-              className="w-12 h-12 rounded-full border-2 border-gray-200 flex items-center justify-center text-gray-400 hover:border-[#F78303] hover:text-[#F78303] transition-all duration-300"
+              className="w-12 h-12 rounded-full border-2 border-gray-200 flex items-center justify-center text-gray-400 hover:border-[#F78303] hover:text-[#F78303] transition-all duration-300 cursor-pointer"
             >
               <ChevronRight size={20} />
             </button>

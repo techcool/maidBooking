@@ -71,7 +71,7 @@ export function ScrollToTop() {
       onClick={scrollToTop}
       onMouseEnter={handleMouseEnter}
       onMouseLeave={handleMouseLeave}
-      className="fixed bottom-8 right-8 z-50 w-14 h-14 bg-gradient-to-r from-[#F78303] to-[#FFB500] text-white rounded-full shadow-2xl flex items-center justify-center opacity-0"
+      className="fixed bottom-8 right-8 z-50 w-14 h-14 bg-gradient-to-r from-[#F78303] to-[#FFB500] text-white rounded-full shadow-2xl flex items-center justify-center opacity-0 cursor-pointer"
       style={{ pointerEvents: isVisible ? 'auto' : 'none' }}
       aria-label="Scroll to top"
     >

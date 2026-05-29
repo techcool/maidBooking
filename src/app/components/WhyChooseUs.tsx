@@ -107,30 +107,30 @@ export function WhyChooseUs() {
   }, []);
 
   return (
-    <section ref={sectionRef} id="why-us" className="py-32 bg-white relative">
+    <section ref={sectionRef} id="why-us" className="py-32 pb-0 bg-white relative">
       {/* Ghost text */}
-      <div
-        ref={ghostRef}
-        className="absolute top-1/2 -translate-y-1/2 whitespace-nowrap select-none pointer-events-none z-0 overflow-hidden"
-        style={{ left: "-5%" }}
-      >
-        <span
-          className="font-black uppercase text-[#F78303]"
-          style={{
-            fontSize: "clamp(6rem, 15vw, 18rem)",
-            opacity: 0.035,
-            letterSpacing: "-0.02em",
-          }}
+        <div
+          ref={ghostRef}
+          className="absolute top-1/2 -translate-y-1/2 whitespace-nowrap select-none pointer-events-none z-0 overflow-hidden w-full"
+          style={{ left: "-5%" }}
         >
-          WHY CHOOSE US &nbsp; WHY CHOOSE US
-        </span>
-      </div>
-
+          <span
+            className="font-black uppercase text-[#F78303]"
+            style={{
+              fontSize: "clamp(6rem, 15vw, 18rem)",
+              opacity: 0.035,
+              letterSpacing: "-0.02em",
+            }}
+          >
+            WHY CHOOSE US &nbsp; WHY CHOOSE US
+          </span>
+        </div>
+     
       <div className="max-w-[1680px] mx-auto px-6 lg:px-12 relative z-10">
         {/* Two Column Layout */}
-        <div className="grid lg:grid-cols-2 gap-12 lg:gap-20 lg:min-h-screen items-start">
+        <div className="grid lg:grid-cols-2 gap-12 lg:gap-20 lg:min-h-screen ">
           {/* Left Column - Sticky Heading */}
-          <div ref={titleRef} className="flex flex-col justify-start self-start">
+          <div className="flex flex-col">
             <div className="sticky top-20 pb-8">
               <p className="uppercase tracking-[0.3em] text-[#F78303] text-sm mb-4">
                 Our advantages
@@ -177,7 +177,7 @@ export function WhyChooseUs() {
                   delay: index * 0.09,
                   ease: [0.16, 1, 0.3, 1],
                 }}
-                className="group mb-6 bg-gradient-to-br bg-orange-50 rounded-3xl p-6 border border-gray-200 hover:shadow-lg transition-shadow duration-300 cursor-pointer"
+                className="group mb-6 bg-gradient-to-br hover:bg-white bg-orange-50 rounded-3xl rounded-br-none p-6 hover:shadow-lg transition-shadow duration-300 cursor-pointer "
               >
                 <div className="flex flex-col gap-4 items-start">
                   {/* Larger Icon - Bordered Circle */}
